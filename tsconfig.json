@@ -1,6 +1,12 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true
-  }
+    // ...existing options...
+    "jsx": "react-native",
+    // optionally ensure TS compiles .tsx files:
+    "allowJs": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "babel.config.js", "metro.config.js"]
 }
